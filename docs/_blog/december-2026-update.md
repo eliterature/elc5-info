@@ -34,9 +34,11 @@ Round 2 used the collection's median score as a threshold. Each work was rated b
 
 ## Acceptance
 
-Of approximately 400 submissions, including individual works and sub-collections, we accepted around 100, for an approximate 25% acceptance rate. As of this writing, the accepted count is provisional, as authors may still decide not to include their work in the final collection.
+Of approximately 400 submissions, including individual works and sub-collections, we accepted around 100, for an approximate 25% acceptance rate. As of this writing, the accepted count is provisional, as authors may still decide not to include their work in the final collection. In some cases, a work was submitted on behalf of another person or set of authors.
 
 ### Accepted Work Language Diversity
+
+Some works contain multiple languages. While many were created in a single language, the percentiles do not match one-to-one with the total number of works.
 
 | Recorded language | Percentage of entries |
 | --- | ---: |
@@ -61,6 +63,8 @@ Of approximately 400 submissions, including individual works and sub-collections
 | Wixárika/Huichol (HCH) | 1.0% |
 
 ### Accepted Publication Country
+
+For works with multiple authors, it was common for these authors to be located in different countries.
 
 | Recorded publication country or region | Percentage of entries |
 | --- | ---: |
