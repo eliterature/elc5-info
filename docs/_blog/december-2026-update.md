@@ -6,11 +6,11 @@ author: "ELC5 Editorial Collective"
 permalink: /blog/december-2026-update/
 ---
 
-We have now completed our Round 1 and Round 2 phases of reviewing and have final selections based on scoring from external reviewers and internal discussions. This post explains these processes and our next steps.
+We have now completed the Round 1 and Round 2 phases of our review process and have made final selections based on scores from external reviewers and internal discussions. This post explains these processes and our next steps.
 
 ## Round 1
 
-As discussed in our May 2026 update, we previously completed our Round 0 of reviewing. This consisted of checking for duplicates, verifying all submitted materials could be accessed, and making notes about works potentially needing special attention. From this step, we compiled a list of reviewers and assigned them works based on language skills or special expertise.
+As discussed in our May 2026 update, we previously completed a preliminary Round 0. This consisted of checking for duplicates, verifying that all submitted materials could be accessed, and noting works that might need special attention. From this step, we compiled a list of reviewers and assigned works based on language skills or special expertise.
 
 As part of this Round 1 reviewing process, we asked reviewers to consider the following criteria:
 
@@ -18,23 +18,23 @@ As part of this Round 1 reviewing process, we asked reviewers to consider the fo
 * **Criticality, intentionality, reflexivity, and specificity of medium**: We are especially interested in works operating with critical awareness of the platforms and systems they inhabit. As distinctions between electronic literature and other digital art forms continue to blur, we prioritize works foregrounding language, narrative, and meaning-making, even as they move across genres and media.
 * **Supporting e-lit pedagogy**: We want to recognize works with scholarly, pedagogical, and archival value, including those produced with or from critical/scholarly tools.
 
-Reviewers were asked to rate a work on a Likert scale of 1 (strongly recommend) to 5 (Strongly Do Not Recommend) on if a work matched at least two of the criteria and provide a rationale for the choice.
+Reviewers were asked to rate whether a work matched at least two of the criteria on a Likert scale of 1 (Strongly Recommend) to 5 (Strongly Do Not Recommend) and provide a rationale for their rating.
 
-Based on these results, we then internally verified all works had a reviewer score and helped any reviewers who faced issues with accessing a work.
+Based on these results, we internally verified that all works had a reviewer score and helped reviewers who encountered issues accessing a work.
 
 ## Round 2
 
-Using Round 1 scores, we filtered the collection into those works with the lowest and highest external reviewer scores. We then internally began our Round 2 deliberations.
+Using the Round 1 scores, we began our internal Round 2 deliberations.
 
-Round 2 was a "50th percentile" process where a work was rated either "above" or "below" the average scoring across the collection from the editors.
+Round 2 used the collection's median score as a threshold. Each work was rated by the editors as either "above" or "below" this average.
 
-* To continue to final acceptance, a work needed both a higher external reviewer score and an "above average" rating from all the editors.
-* If a work received a lower external reviewer score and a "below average" internal score, it was moved to a "Not Accepted" pile.
-* If there was a disagreement between external reviewer and internal scoring, a work needed unanimous approval from the editors to be marked as "Accepted."
+* To continue to final acceptance, a work needed both a favorable external reviewer score and an "above average" rating from all of the editors.
+* If a work received an unfavorable external reviewer score and a "below average" internal score, it was moved to a "Not Accepted" pile.
+* If external and internal scoring differed, a work needed unanimous approval from the editors to be marked "Accepted."
 
 ## Acceptance
 
-Of the approximately 400 submissions, including individual works and sub-collections, we accepted around 100, an approximate 25% acceptance rate. As of this writing, this number is only the "accepted" and not "final," as authors may still decide not to have their work included in the final collection.
+Of approximately 400 submissions, including individual works and sub-collections, we accepted around 100, for an approximate 25% acceptance rate. As of this writing, the accepted count is provisional, as authors may still decide not to include their work in the final collection.
 
 ### Accepted Work Language Diversity
 
@@ -92,9 +92,9 @@ Of the approximately 400 submissions, including individual works and sub-collect
 
 ### Accepted Forms
 
-The accepted works continue dominate trends within the larger community.
+The accepted works continue to reflect trends within the larger community.
 
-The most common submission forms are the following:
+The most common accepted forms are the following:
 
 * Interactive narrative and/or fiction
 * Interactive and/or computational poetry
@@ -104,7 +104,7 @@ The most common submission forms are the following:
 
 ### Accepted Publication Dates
 
-Accepted works also continue to match previous trends for Electronic Literature Collection publication dates, with the majority close to or matching the same year of the call for submission:
+Accepted works also continue to match previous trends for Electronic Literature Collection publication dates, with the majority close to or matching the same year of the call for submissions:
 
 | Recorded publication year | Percentage of entries |
 | --- | ---: |
