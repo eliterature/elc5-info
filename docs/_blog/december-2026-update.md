@@ -6,41 +6,43 @@ author: "ELC5 Editorial Collective"
 permalink: /blog/december-2026-update/
 ---
 
-We have now completed the Round 1 and Round 2 phases of our review process and have made final selections based on scores from external reviewers and internal discussions. This post explains these processes and our next steps.
+We have now completed the Round 1 and Round 2 phases of our review process and made selections based on scores from external reviewers and internal discussions. This post describes those stages and our next steps.
 
 ## Round 1
 
-As discussed in our May 2026 update, we previously completed a preliminary Round 0. This consisted of checking for duplicates, verifying that all submitted materials could be accessed, and noting works that might need special attention. From this step, we compiled a list of reviewers and assigned works based on language skills or special expertise.
+As discussed in our May 2026 update, we previously completed a preliminary Round 0. This stage involved checking for duplicates, confirming access to submitted materials, and identifying works requiring special attention. We also compiled a reviewer list and assigned works according to language skills or areas of expertise.
 
 As part of this Round 1 reviewing process, we asked reviewers to consider the following criteria:
 
-* **Legibility as e-lit**:  We consider eligible literary works as any work fundamentally shaped by its digital nature, whether they exist purely on screens, in hybrid formats, in print, or in physical spaces.
-* **Criticality, intentionality, reflexivity, and specificity of medium**: We are especially interested in works operating with critical awareness of the platforms and systems they inhabit. As distinctions between electronic literature and other digital art forms continue to blur, we prioritize works foregrounding language, narrative, and meaning-making, even as they move across genres and media.
-* **Supporting e-lit pedagogy**: We want to recognize works with scholarly, pedagogical, and archival value, including those produced with or from critical/scholarly tools.
+* **Legibility as e-lit**: Eligible literary works are fundamentally shaped by their digital nature, whether they appear on screens, in hybrid formats, in print, or in physical spaces.
+* **Criticality, intentionality, reflexivity, and specificity of medium**: We are especially interested in works engaging critically with the platforms and systems they inhabit. As distinctions between electronic literature and other digital art forms continue to blur, we prioritize works foregrounding language, narrative, and meaning-making as they move across genres and media.
+* **Supporting e-lit pedagogy**: We aim to recognize works with scholarly, pedagogical, and archival value, including works produced with or through critical and scholarly tools.
 
-Reviewers were asked to rate whether a work matched at least two of the criteria on a Likert scale of 1 (Strongly Recommend) to 5 (Strongly Do Not Recommend) and provide a rationale for their rating.
+Reviewers were asked to determine whether each work matched at least two of the criteria, assign a rating on a Likert scale from 1 (Strongly Recommend) to 5 (Strongly Do Not Recommend), and provide a rationale for their rating.
 
-Based on these results, we internally verified that all works had a reviewer score and helped reviewers who encountered issues accessing a work.
+Based on these results, we verified a reviewer score for every work and assisted reviewers encountering difficulty with access.
 
 ## Round 2
 
 Using the Round 1 scores, we began our internal Round 2 deliberations.
 
-Round 2 used the collection's median score as a threshold. Each work was rated by the editors as either "above" or "below" this average.
+Round 2 used the collection's median score as a threshold. Each editor then rated every work as "above" or "below" this median.
 
-* To continue to final acceptance, a work needed both a favorable external reviewer score and an "above average" rating from all of the editors.
-* If a work received an unfavorable external reviewer score and a "below average" internal score, it was moved to a "Not Accepted" pile.
-* If external and internal scoring differed, a work needed unanimous approval from the editors to be marked "Accepted."
+* To advance to final selection, a work needed both a favorable external reviewer score and an "above median" rating from all editors.
+* A work with an unfavorable external reviewer score and a "below median" internal rating was marked "Not Selected."
+* When external and internal ratings differed, a work required unanimous approval from the editors to be marked "Selected."
 
-## Acceptance
+## Selection Reporting
 
-Of approximately 400 submissions, including individual works and sub-collections, we accepted around 100, for an approximate 25% acceptance rate. As of this writing, the accepted count is provisional, as authors may still decide not to include their work in the final collection. In some cases, a work was submitted on behalf of another person or set of authors.
+Of approximately 400 submissions, including individual works and sub-collections, we selected approximately 100 works, for a selection rate of approximately 25%. As of this writing, the selection count is provisional: authors may still decide not to include their work in the final collection. In some cases, a work was submitted on behalf of another person or group of authors who may not know it was submitted.
 
-### Accepted Work Language Diversity
+Based on author agreement, archival factors, and other details, the final number of entries may also vary considerably. The ELC5 editors are still considering whether certain sub-collections are feasible, reviewing licensing restrictions for a few work formats, and discussing technical issues related to preserving other works.
 
-Some works contain multiple languages. While many were created in a single language, the percentiles do not match one-to-one with the total number of works.
+### Selected Work Language Diversity
 
-| Recorded language | Percentage of entries |
+A single entry may contain multiple languages or provide language-specific versions of a work. In the combined language data, English-language works account for a clear majority.
+
+| Included language | Percentage of entries |
 | --- | ---: |
 | English (EN) | 70.2% |
 | Spanish (ES) | 12.5% |
@@ -62,24 +64,57 @@ Some works contain multiple languages. While many were created in a single langu
 | Urdu (UR) | 1.0% |
 | Wixárika/Huichol (HCH) | 1.0% |
 
-### Accepted Publication Country
+Grouping entries by the number of recorded languages shows 94.2% reporting one or more languages. Of these entries, 81.7% report a single language and 12.5% report multiple languages. The remaining 5.8% do not include an explicit language in their metadata. We respected this absence and did not supply a language where none was reported.
 
-For works with multiple authors, it was common for these authors to be located in different countries.
+| Single recorded language | Percentage of entries |
+| --- | ---: |
+| English (EN) | 58.7% |
+| Spanish (ES) | 7.7% |
+| Portuguese (PT, including PT-EU) | 4.8% |
+| Arabic (AR) | 1.9% |
+| Finnish (FI) | 1.9% |
+| French (FR) | 1.9% |
+| Catalan (CA) | 1.0% |
+| Italian (IT) | 1.0% |
+| Norwegian (NO) | 1.0% |
+| Russian (RU) | 1.0% |
+| Swedish (SV) | 1.0% |
+| **Total with single reported language** | **81.7%** |
 
-| Recorded publication country or region | Percentage of entries |
+| Multiple recorded language codes | Percentage of entries |
+| --- | ---: |
+| ES + EN | 2.9% |
+| ZH + EN | 1.9% |
+| CA + EN | 1.0% |
+| DE + EN + ES + FA + FR + IT + JA + KO + UR | 1.0% |
+| FR + JA + EN | 1.0% |
+| HE + EN | 1.0% |
+| JA + EN | 1.0% |
+| NO + EN | 1.0% |
+| PT + EN | 1.0% |
+| ES + HCH | 1.0% |
+| **Total with multiple reported languages** | **12.5%** |
+
+As part of the final submission and metadata verification process, we hope to clarify the 5.8% of entries with missing language metadata.
+
+### Selected Creator Region or Country
+
+For reviewing purposes, we did not adjust or independently verify the submitted nationality information. The totals show 90.4% of entries with country or region information and 9.6% with no recorded location.
+
+| Single recorded publication country or region | Percentage of entries |
 | --- | ---: |
 | United States | 38.5% |
 | United Kingdom, including England | 6.7% |
 | Canada | 5.8% |
-| Brazil | 4.8% |
 | Argentina | 3.8% |
 | Australia | 3.8% |
 | France | 3.8% |
-| Portugal | 2.9% |
+| Brazil | 3.8% |
 | Spain | 2.9% |
 | Finland | 1.9% |
 | Germany | 1.9% |
 | Norway | 1.9% |
+| Portugal | 1.9% |
 | Denmark | 1.0% |
 | Hong Kong | 1.0% |
 | India | 1.0% |
@@ -93,12 +128,20 @@ For works with multiple authors, it was common for these authors to be located i
 | Singapore | 1.0% |
 | South Korea | 1.0% |
 | Sweden | 1.0% |
+| **Total with one location** | **89.4%** |
 
-### Accepted Forms
+| Multiple recorded publication countries or regions | Percentage of entries |
+| --- | ---: |
+| Brazil + Portugal | 1.0% |
+| **Total with multiple locations** | **1.0%** |
 
-The accepted works continue to reflect trends within the larger community.
+As part of the final submission and metadata verification process, we hope to clarify the remaining 9.6% of entries with missing region or creator-country data.
 
-The most common accepted forms are the following:
+### Selected Forms
+
+The selected works continue to reflect broader trends in the electronic literature community.
+
+The most common forms are:
 
 * Interactive narrative and/or fiction
 * Interactive and/or computational poetry
@@ -106,9 +149,9 @@ The most common accepted forms are the following:
 * Visual, animated, and video-based
 * Archival, map- or place-based work
 
-### Accepted Publication Dates
+### Selected Publication Dates
 
-Accepted works also continue to match previous trends for Electronic Literature Collection publication dates, with the majority close to or matching the same year of the call for submissions:
+Selected works also follow earlier Electronic Literature Collection trends in publication dates, with most published near or in the year of the call for submissions:
 
 | Recorded publication year | Percentage of entries |
 | --- | ---: |
@@ -124,4 +167,4 @@ Accepted works also continue to match previous trends for Electronic Literature 
 
 ## Notifications and Next Steps
 
-The ELC5 editors will be taking a break from the middle of December 2026 to the middle of January 2027. Our next steps include sending notifications, preparing forms for collection of final metadata, and recording traversals throughout early 2027.
+The ELC5 editors will pause project work from mid-December 2026 through mid-January 2027. Next steps include sending notifications, preparing forms to collect final metadata, and recording traversals throughout early to mid-2027.
