@@ -2,6 +2,7 @@ title: Call for Submissions
 description: The Electronic Literature Organization (ELO) seeks submissions for Volume 5 of the Electronic Literature Collection.
 url: https://eliterature.github.io
 baseurl: /elc5-info
+future: true
 # Using default Jekyll theme with custom CSS
 plugins:
   - jekyll-feed
